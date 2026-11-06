@@ -6,4 +6,4 @@
 :: |____/|_|_| |_| |_| .__/|_|  \___/  |_|  |_|\__,_|_| |_|\__,_|\__, |\___|_|
 ::                   |_|                                         |___/
 ::
-start "" "C:\Program Files (x86)\simpro\bin\simpro.exe"
+start "" "C:\Program Files (x86)\SIMAGIC\Simpro3\bin\simpro3.exe"
