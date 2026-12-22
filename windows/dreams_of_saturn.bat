@@ -12,4 +12,4 @@
 :: |____/ \__,_|\__|\__,_|_|  |_| |_|
 ::
 ::
-start "" "D:\Dreams of Saturn 3\Dreams of Saturn 3.exe"
+start "" "D:\Dreams of Saturn FE\Dreams of Saturn FE.exe"
